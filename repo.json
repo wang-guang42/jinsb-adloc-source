@@ -1,61 +1,105 @@
 {
   "name": "小胖宝自用插件",
-  "description": "翻咔（新版）/百度网盘/夸克网盘/美图秀秀/中国电信：去广告",
+  "description": "去广告+虚拟定位，只留这两样",
   "packages": [
     {
       "id": "com.xiaom.baidunetdisk.adloc",
-      "name": "百度网盘去广告",
-      "version": "1.0",
+      "name": "百度网盘去广告+虚拟定位",
+      "version": "1.1",
       "author": "小m",
-      "description": "百度网盘去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+      "description": "百度网盘去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
       "section": "Apps",
       "app": "com.baidu.netdisk",
-      "file": "packages/com.xiaom.baidunetdisk.adloc-1.0.json",
-      "sha256": "57817926f430dd97258482b133cc4e56382ef97f0ab732b20712d70e475e088a"
+      "file": "packages/com.xiaom.baidunetdisk.adloc-1.1.json",
+      "sha256": "099c7de5e795bb1f4dc21cee5832d8500b385f1aa0c6915a1d8e087e13b85b9a"
+    },
+    {
+      "id": "com.xiaom.bluedx.adloc",
+      "name": "Blued X 去广告+虚拟定位",
+      "version": "2.2",
+      "author": "小m",
+      "description": "Blued X 去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+      "section": "Apps",
+      "app": "com.danlan.xiaolan",
+      "file": "packages/com.xiaom.bluedx.adloc-2.2.json",
+      "sha256": "ea2e3bf4e6591de5130aa18c6a857cd18d116beaf3cb52018d75d4da6d1794c9"
     },
     {
       "id": "com.xiaom.chinatelecom.adloc",
-      "name": "中国电信去广告",
-      "version": "1.0",
+      "name": "中国电信去广告+虚拟定位",
+      "version": "1.1",
       "author": "小m",
-      "description": "中国电信去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+      "description": "中国电信去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
       "section": "Apps",
       "app": "CtClient",
-      "file": "packages/com.xiaom.chinatelecom.adloc-1.0.json",
-      "sha256": "daf5c16c0aeef9a9c440f6116b830a046248567e5cf8b108496df329b2e98d77"
+      "file": "packages/com.xiaom.chinatelecom.adloc-1.1.json",
+      "sha256": "10b82df7f49472afd8efe8c29ac305e4e551eab775d02a2e5e4c6890e38ac00b"
+    },
+    {
+      "id": "com.xiaom.douyin.adloc",
+      "name": "抖音去广告+虚拟定位",
+      "version": "2.1",
+      "author": "小m",
+      "description": "抖音去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+      "section": "Apps",
+      "app": "com.ss.iphone.ugc.Aweme",
+      "file": "packages/com.xiaom.douyin.adloc-2.1.json",
+      "sha256": "625caecbe16d2b7917636890cee22a6edfd081ea6d9cab47e0f63119a145ee57"
+    },
+    {
+      "id": "com.xiaom.fanka.adloc",
+      "name": "翻咔去广告+虚拟定位",
+      "version": "2.1",
+      "author": "小m",
+      "description": "翻咔去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+      "section": "Apps",
+      "app": "com.wealoha.aloha",
+      "file": "packages/com.xiaom.fanka.adloc-2.1.json",
+      "sha256": "5948f11f816218dd0ddcd5e7ba6810b1e43669b76ea722231430fb523896145c"
     },
     {
       "id": "com.xiaom.fankanew.adloc",
-      "name": "翻咔（新版）去广告",
-      "version": "1.0",
+      "name": "翻咔（新版）去广告+虚拟定位",
+      "version": "1.1",
       "author": "小m",
-      "description": "翻咔（新版）去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+      "description": "翻咔（新版）去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
       "section": "Apps",
       "app": "com.jiccos.aloha",
-      "file": "packages/com.xiaom.fankanew.adloc-1.0.json",
-      "sha256": "e89bf7d906cb165ed712e609c543dcfa9b545268f23539141155f61cb16532b5"
+      "file": "packages/com.xiaom.fankanew.adloc-1.1.json",
+      "sha256": "9135aa534c4904f393ddf6f2b001d5e6092735628ba2301e75c9343785524852"
     },
     {
       "id": "com.xiaom.meitu.adloc",
-      "name": "美图秀秀去广告",
-      "version": "1.0",
+      "name": "美图秀秀去广告+虚拟定位",
+      "version": "1.1",
       "author": "小m",
-      "description": "美图秀秀去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+      "description": "美图秀秀去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
       "section": "Apps",
       "app": "com.meitu.mtxx",
-      "file": "packages/com.xiaom.meitu.adloc-1.0.json",
-      "sha256": "ce0c1f631d09621624f8c7c834e0c2416eca79d18f256166397e3ad8da22db06"
+      "file": "packages/com.xiaom.meitu.adloc-1.1.json",
+      "sha256": "d001aec3fd32281d7f499cac3841e12a0b1a2a98382b4a042a9aab9ff20767b4"
     },
     {
       "id": "com.xiaom.quarkdrive.adloc",
-      "name": "夸克网盘去广告",
-      "version": "1.0",
+      "name": "夸克网盘去广告+虚拟定位",
+      "version": "1.1",
       "author": "小m",
-      "description": "夸克网盘去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+      "description": "夸克网盘去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
       "section": "Apps",
       "app": "com.quark.clouddrive",
-      "file": "packages/com.xiaom.quarkdrive.adloc-1.0.json",
-      "sha256": "b23c4cafaf5a245539a27c95bef5c40a338f59fac894f5e54cd6fb1ca644f359"
+      "file": "packages/com.xiaom.quarkdrive.adloc-1.1.json",
+      "sha256": "7bd9b0baf1992e638d8be65be6f884fd8c347c2dddc955a1d639c78a5cfe8bc6"
+    },
+    {
+      "id": "com.xiaom.wechat.adloc",
+      "name": "微信去广告+虚拟定位",
+      "version": "2.1",
+      "author": "小m",
+      "description": "微信去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+      "section": "Apps",
+      "app": "com.tencent.xin",
+      "file": "packages/com.xiaom.wechat.adloc-2.1.json",
+      "sha256": "a9c05e76d09d4fe842dd2b3567f630fbf4d43b8b3f24fac362af33bf9af9df61"
     }
   ]
 }
