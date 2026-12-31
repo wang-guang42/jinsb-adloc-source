@@ -16,13 +16,13 @@
     {
       "id": "com.xiaom.bluedx.adloc",
       "name": "Blued X 去广告+虚拟定位",
-      "version": "2.7",
+      "version": "3.0",
       "author": "小m",
-      "description": "Blued X 去广告+虚拟定位：开屏/信息流/插屏分开开关，定位默认石家庄。诊断开关默认关，只在找广告类名时开。",
+      "description": "Blued X 去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.danlan.xiaolan",
-      "file": "packages/com.xiaom.bluedx.adloc-2.7.json",
-      "sha256": "eb4faea336af647ab2e98f8bbffc29a4f49a459f18f613f38ff699cacafbcd80"
+      "file": "packages/com.xiaom.bluedx.adloc-3.0.json",
+      "sha256": "06d8faa4bb021009bb9ec77de2c266b18ca766ee7d66b288b0acb6d7c95668cb"
     },
     {
       "id": "com.xiaom.chinatelecom.adloc",
