@@ -1,0 +1,42 @@
+{
+ "id": "com.xiaom.baidunetdisk.adloc",
+ "name": "百度网盘去广告",
+ "version": "1.0",
+ "author": "小m",
+ "description": "百度网盘去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+ "section": "Apps",
+ "app": "com.baidu.netdisk",
+ "prefs": [
+  {
+   "key": "noads",
+   "title": "去广告总开关",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "splash",
+   "title": "开屏广告",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "feedads",
+   "title": "信息流广告",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "popupads",
+   "title": "插屏/弹窗广告",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "diag",
+   "title": "诊断日志（排查用，平时关）",
+   "kind": "switch",
+   "default": false
+  }
+ ],
+ "script": "// 去广告 (jinsb app tweak) v1.0: 开屏/信息流/插屏分开开关, 只用 always() 原生直返\n// Blued X 专项 v2.1: 广告分三组开关(开屏/信息流/插屏), 仍只用 always() 原生直返\nconst AD_GROUPS = {\n  splash: [\n    [\"BUSplashAdView\", \"loadAdData\"], [\"CSJSplashAd\", \"loadAdData\"],\n    [\"GDTSplashAd\", \"loadAdAndShowInWindow:\"], [\"KSAdSplashViewController\", \"loadAdData\"],\n    [\"SigmobSplashAd\", \"loadSplashAd\"], [\"WindSplashAd\", \"loadAdData\"],\n    [\"ABUSplashAd\", \"loadAdData\"], [\"BUNativeExpressSplashAdView\", \"loadAdData\"],\n    [\"CSJSplashAdView\", \"loadAdData\"], [\"GDTAdSplash\", \"loadAdAndShowInWindow:\"],\n  ],\n  feedads: [\n    [\"GADBannerView\", \"loadRequest:\"], [\"BUNativeExpressBannerView\", \"loadAdData\"],\n    [\"CSJNativeExpressAdManager\", \"loadAdData\"], [\"GDTUnifiedBannerView\", \"loadAdAndShow\"],\n    [\"MTGBannerAdView\", \"loadBannerAd\"], [\"BUNativeAdManager\", \"loadAdData\"],\n    [\"CSJNativeAdManager\", \"loadAdData\"], [\"GDTUnifiedNativeAd\", \"loadAd\"],\n    [\"KSAdNativeAdManager\", \"loadAdData\"],\n  ],\n  popupads: [\n    [\"GADInterstitialAd\", \"loadWithAdUnitID:request:completionHandler:\"],\n    [\"GADRewardedAd\", \"loadWithAdUnitID:request:completionHandler:\"],\n    [\"BUNativeExpressInterstitialAd\", \"loadAdData\"], [\"GDTUnifiedInterstitialAd\", \"loadAd\"],\n    [\"CSJInterstitialAd\", \"loadAdData\"], [\"BUInterstitialAd\", \"loadAdData\"],\n  ],\n};\n\n\nconst adSwitches = { splash: [], feedads: [], popupads: [] };\nfor (const group of Object.keys(AD_GROUPS)) {\n  for (const [name, sel] of AD_GROUPS[group]) {\n    try { if (cls(name)) adSwitches[group].push(always(name, sel, 0)); } catch (e) {}\n  }\n}\nlet diagOn = false;\nconst diagSeen = {};\ntry {\n  if (cls(\"UIView\")) {\n    hook(\"UIView\", \"didMoveToWindow\", (self, orig) => {\n      orig();\n      if (!diagOn) return;\n      try {\n        const n = String(self.className ? self.className() : \"\");\n        if (/ad|splash|promo|banner/i.test(n) && !diagSeen[n]) {\n          diagSeen[n] = 1;\n          log(\"adloc-diag view: \" + n);\n        }\n      } catch (e) {}\n    });\n  }\n} catch (e) {}\nfunction applyAll(masterOn) {\n  let noads = true, splash = true, feedads = true, popupads = true;\n  try {\n    noads = !!pref(\"noads\");\n    splash = pref(\"splash\") !== false;\n    feedads = pref(\"feedads\") !== false;\n    popupads = pref(\"popupads\") !== false;\n    diagOn = !!pref(\"diag\");\n  } catch (e) {}\n  for (const turn of adSwitches.splash) turn(masterOn && noads && splash);\n  for (const turn of adSwitches.feedads) turn(masterOn && noads && feedads);\n  for (const turn of adSwitches.popupads) turn(masterOn && noads && popupads);\n}\napplyAll(true);\nonPrefs(() => applyAll(true));\nonSwitch(on => applyAll(on));\nlog(\"adloc generic v1.0 loaded\");\n"
+}

@@ -3,6 +3,17 @@
   "description": "Blued X / 抖音 / 微信 / 翻咔：去广告 + 虚拟定位（经纬度在插件设置里填）",
   "packages": [
     {
+      "id": "com.xiaom.baidunetdisk.adloc",
+      "name": "百度网盘去广告",
+      "version": "1.0",
+      "author": "小m",
+      "description": "百度网盘去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+      "section": "Apps",
+      "app": "com.baidu.netdisk",
+      "file": "packages/com.xiaom.baidunetdisk.adloc-1.0.json",
+      "sha256": "57817926f430dd97258482b133cc4e56382ef97f0ab732b20712d70e475e088a"
+    },
+    {
       "id": "com.xiaom.bluedx.adloc",
       "name": "Blued X 去广告+虚拟定位",
       "version": "2.1",
@@ -12,6 +23,17 @@
       "app": "com.danlan.xiaolan",
       "file": "packages/com.xiaom.bluedx.adloc-2.1.json",
       "sha256": "457fa8e55397d58937276ab621b273fa60aa477a9c0479d484042a25ed84b861"
+    },
+    {
+      "id": "com.xiaom.chinatelecom.adloc",
+      "name": "中国电信去广告",
+      "version": "1.0",
+      "author": "小m",
+      "description": "中国电信去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+      "section": "Apps",
+      "app": "CtClient",
+      "file": "packages/com.xiaom.chinatelecom.adloc-1.0.json",
+      "sha256": "daf5c16c0aeef9a9c440f6116b830a046248567e5cf8b108496df329b2e98d77"
     },
     {
       "id": "com.xiaom.douyin.adloc",
@@ -34,6 +56,39 @@
       "app": "com.wealoha.aloha",
       "file": "packages/com.xiaom.fanka.adloc-2.0.json",
       "sha256": "79b40e9659e66c4c67a6ccb0b03e63a78fa8081aa1cc2e48eaf0078d6883bb1e"
+    },
+    {
+      "id": "com.xiaom.fankanew.adloc",
+      "name": "翻咔（新版）去广告",
+      "version": "1.0",
+      "author": "小m",
+      "description": "翻咔（新版）去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+      "section": "Apps",
+      "app": "com.jiccos.aloha",
+      "file": "packages/com.xiaom.fankanew.adloc-1.0.json",
+      "sha256": "e89bf7d906cb165ed712e609c543dcfa9b545268f23539141155f61cb16532b5"
+    },
+    {
+      "id": "com.xiaom.meitu.adloc",
+      "name": "美图秀秀去广告",
+      "version": "1.0",
+      "author": "小m",
+      "description": "美图秀秀去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+      "section": "Apps",
+      "app": "com.meitu.mtxx",
+      "file": "packages/com.xiaom.meitu.adloc-1.0.json",
+      "sha256": "ce0c1f631d09621624f8c7c834e0c2416eca79d18f256166397e3ad8da22db06"
+    },
+    {
+      "id": "com.xiaom.quarkdrive.adloc",
+      "name": "夸克网盘去广告",
+      "version": "1.0",
+      "author": "小m",
+      "description": "夸克网盘去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口。诊断开关默认关，只在排查广告类名时开。",
+      "section": "Apps",
+      "app": "com.quark.clouddrive",
+      "file": "packages/com.xiaom.quarkdrive.adloc-1.0.json",
+      "sha256": "b23c4cafaf5a245539a27c95bef5c40a338f59fac894f5e54cd6fb1ca644f359"
     },
     {
       "id": "com.xiaom.wechat.adloc",
