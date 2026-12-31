@@ -1,50 +1,50 @@
 {
- "name": "小胖宝自用插件",
- "description": "Blued X / 抖音 / 微信 / 翻咔：去广告 + 虚拟定位（经纬度在插件设置里填）",
- "packages": [
-  {
-   "id": "com.xiaom.bluedx.adloc",
-   "name": "Blued X 去广告+虚拟定位",
-   "version": "2.0",
-   "author": "小m",
-   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
-   "section": "Apps",
-   "app": "com.danlan.xiaolan",
-   "file": "packages/com.xiaom.bluedx.adloc-2.0.json",
-   "sha256": "755140d11207c933065c2a452d99da1724ae2eb94f2ff745da877baebde638cf"
-  },
-  {
-   "id": "com.xiaom.douyin.adloc",
-   "name": "抖音去广告+虚拟定位",
-   "version": "2.0",
-   "author": "小m",
-   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
-   "section": "Apps",
-   "app": "com.ss.iphone.ugc.Aweme",
-   "file": "packages/com.xiaom.douyin.adloc-2.0.json",
-   "sha256": "13e8b1e50516239d52a89cb993fa0179899483d21ba3658bdd473f7c59cd8b8b"
-  },
-  {
-   "id": "com.xiaom.fanka.adloc",
-   "name": "翻咔去广告+虚拟定位",
-   "version": "2.0",
-   "author": "小m",
-   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
-   "section": "Apps",
-   "app": "com.wealoha.aloha",
-   "file": "packages/com.xiaom.fanka.adloc-2.0.json",
-   "sha256": "79b40e9659e66c4c67a6ccb0b03e63a78fa8081aa1cc2e48eaf0078d6883bb1e"
-  },
-  {
-   "id": "com.xiaom.wechat.adloc",
-   "name": "微信去广告+虚拟定位",
-   "version": "2.0",
-   "author": "小m",
-   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
-   "section": "Apps",
-   "app": "com.tencent.xin",
-   "file": "packages/com.xiaom.wechat.adloc-2.0.json",
-   "sha256": "a9e9d2d07d883b38ec1e18d23dc46ed565a7d54c724d3ba23955479661330c77"
-  }
- ]
+  "name": "小胖宝自用插件",
+  "description": "Blued X / 抖音 / 微信 / 翻咔：去广告 + 虚拟定位（经纬度在插件设置里填）",
+  "packages": [
+    {
+      "id": "com.xiaom.bluedx.adloc",
+      "name": "Blued X 去广告+虚拟定位",
+      "version": "2.1",
+      "author": "小m",
+      "description": "Blued X 专项去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口；虚拟定位（默认上海）；屏蔽截屏/录屏检测。诊断开关默认关，只在排查广告类名时开。",
+      "section": "Apps",
+      "app": "com.danlan.xiaolan",
+      "file": "packages/com.xiaom.bluedx.adloc-2.1.json",
+      "sha256": "457fa8e55397d58937276ab621b273fa60aa477a9c0479d484042a25ed84b861"
+    },
+    {
+      "id": "com.xiaom.douyin.adloc",
+      "name": "抖音去广告+虚拟定位",
+      "version": "2.0",
+      "author": "小m",
+      "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
+      "section": "Apps",
+      "app": "com.ss.iphone.ugc.Aweme",
+      "file": "packages/com.xiaom.douyin.adloc-2.0.json",
+      "sha256": "13e8b1e50516239d52a89cb993fa0179899483d21ba3658bdd473f7c59cd8b8b"
+    },
+    {
+      "id": "com.xiaom.fanka.adloc",
+      "name": "翻咔去广告+虚拟定位",
+      "version": "2.0",
+      "author": "小m",
+      "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
+      "section": "Apps",
+      "app": "com.wealoha.aloha",
+      "file": "packages/com.xiaom.fanka.adloc-2.0.json",
+      "sha256": "79b40e9659e66c4c67a6ccb0b03e63a78fa8081aa1cc2e48eaf0078d6883bb1e"
+    },
+    {
+      "id": "com.xiaom.wechat.adloc",
+      "name": "微信去广告+虚拟定位",
+      "version": "2.0",
+      "author": "小m",
+      "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
+      "section": "Apps",
+      "app": "com.tencent.xin",
+      "file": "packages/com.xiaom.wechat.adloc-2.0.json",
+      "sha256": "a9e9d2d07d883b38ec1e18d23dc46ed565a7d54c724d3ba23955479661330c77"
+    }
+  ]
 }
