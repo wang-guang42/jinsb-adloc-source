@@ -1,6 +1,6 @@
 {
   "name": "小胖宝自用插件",
-  "description": "Blued X / 抖音 / 微信 / 翻咔：去广告 + 虚拟定位（经纬度在插件设置里填）",
+  "description": "翻咔（新版）/百度网盘/夸克网盘/美图秀秀/中国电信：去广告",
   "packages": [
     {
       "id": "com.xiaom.baidunetdisk.adloc",
@@ -14,17 +14,6 @@
       "sha256": "57817926f430dd97258482b133cc4e56382ef97f0ab732b20712d70e475e088a"
     },
     {
-      "id": "com.xiaom.bluedx.adloc",
-      "name": "Blued X 去广告+虚拟定位",
-      "version": "2.1",
-      "author": "小m",
-      "description": "Blued X 专项去广告：开屏/信息流/插屏分开开关，停常见广告SDK加载入口；虚拟定位（默认上海）；屏蔽截屏/录屏检测。诊断开关默认关，只在排查广告类名时开。",
-      "section": "Apps",
-      "app": "com.danlan.xiaolan",
-      "file": "packages/com.xiaom.bluedx.adloc-2.1.json",
-      "sha256": "457fa8e55397d58937276ab621b273fa60aa477a9c0479d484042a25ed84b861"
-    },
-    {
       "id": "com.xiaom.chinatelecom.adloc",
       "name": "中国电信去广告",
       "version": "1.0",
@@ -34,28 +23,6 @@
       "app": "CtClient",
       "file": "packages/com.xiaom.chinatelecom.adloc-1.0.json",
       "sha256": "daf5c16c0aeef9a9c440f6116b830a046248567e5cf8b108496df329b2e98d77"
-    },
-    {
-      "id": "com.xiaom.douyin.adloc",
-      "name": "抖音去广告+虚拟定位",
-      "version": "2.0",
-      "author": "小m",
-      "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
-      "section": "Apps",
-      "app": "com.ss.iphone.ugc.Aweme",
-      "file": "packages/com.xiaom.douyin.adloc-2.0.json",
-      "sha256": "13e8b1e50516239d52a89cb993fa0179899483d21ba3658bdd473f7c59cd8b8b"
-    },
-    {
-      "id": "com.xiaom.fanka.adloc",
-      "name": "翻咔去广告+虚拟定位",
-      "version": "2.0",
-      "author": "小m",
-      "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
-      "section": "Apps",
-      "app": "com.wealoha.aloha",
-      "file": "packages/com.xiaom.fanka.adloc-2.0.json",
-      "sha256": "79b40e9659e66c4c67a6ccb0b03e63a78fa8081aa1cc2e48eaf0078d6883bb1e"
     },
     {
       "id": "com.xiaom.fankanew.adloc",
@@ -89,17 +56,6 @@
       "app": "com.quark.clouddrive",
       "file": "packages/com.xiaom.quarkdrive.adloc-1.0.json",
       "sha256": "b23c4cafaf5a245539a27c95bef5c40a338f59fac894f5e54cd6fb1ca644f359"
-    },
-    {
-      "id": "com.xiaom.wechat.adloc",
-      "name": "微信去广告+虚拟定位",
-      "version": "2.0",
-      "author": "小m",
-      "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
-      "section": "Apps",
-      "app": "com.tencent.xin",
-      "file": "packages/com.xiaom.wechat.adloc-2.0.json",
-      "sha256": "a9e9d2d07d883b38ec1e18d23dc46ed565a7d54c724d3ba23955479661330c77"
     }
   ]
 }
