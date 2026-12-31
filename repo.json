@@ -5,13 +5,13 @@
     {
       "id": "com.xiaom.baidunetdisk.adloc",
       "name": "百度网盘去广告+虚拟定位",
-      "version": "1.2",
+      "version": "1.3",
       "author": "小m",
-      "description": "百度网盘去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
+      "description": "百度网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.baidu.netdisk",
-      "file": "packages/com.xiaom.baidunetdisk.adloc-1.2.json",
-      "sha256": "c1a2b11b5cdb26ac01636ef455a5980560e224d55908ba8d15b126692c430f0e"
+      "file": "packages/com.xiaom.baidunetdisk.adloc-1.3.json",
+      "sha256": "ff37fdfcda41c6db596cdb888c3c54348312040d5f85b0af316b6c5c295cab58"
     },
     {
       "id": "com.xiaom.bluedx.adloc",
@@ -27,57 +27,57 @@
     {
       "id": "com.xiaom.chinatelecom.adloc",
       "name": "中国电信去广告+虚拟定位",
-      "version": "1.2",
+      "version": "1.3",
       "author": "小m",
-      "description": "中国电信去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
+      "description": "中国电信去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "CtClient",
-      "file": "packages/com.xiaom.chinatelecom.adloc-1.2.json",
-      "sha256": "dfa78505421795f62f8ce3b6825cf8ce7b28d934b1f929d0220cf146d14c00cb"
+      "file": "packages/com.xiaom.chinatelecom.adloc-1.3.json",
+      "sha256": "c84a907e890333a6b2b5dc4a0f8cd3455695051b0924d1fc83b898a4d1f7d15a"
     },
     {
       "id": "com.xiaom.fanka.adloc",
       "name": "翻咔去广告+虚拟定位",
-      "version": "2.2",
+      "version": "2.3",
       "author": "小m",
-      "description": "翻咔去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
+      "description": "翻咔去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.wealoha.aloha",
-      "file": "packages/com.xiaom.fanka.adloc-2.2.json",
-      "sha256": "81cfeba397e0b5b13cd762f9ca81b3fa8422d4cc851df089f5c59f87305236db"
+      "file": "packages/com.xiaom.fanka.adloc-2.3.json",
+      "sha256": "def07bb3d88bc271ad412034cc87b6bd6d0bc388ca2fe478ce5da5d706c6c672"
     },
     {
       "id": "com.xiaom.fankanew.adloc",
       "name": "翻咔（新版）去广告+虚拟定位",
-      "version": "1.2",
+      "version": "1.3",
       "author": "小m",
-      "description": "翻咔（新版）去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
+      "description": "翻咔（新版）去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.jiccos.aloha",
-      "file": "packages/com.xiaom.fankanew.adloc-1.2.json",
-      "sha256": "857f7930f3e811ff483392e1085d9c0392c485ac0b2462d24da8e408757e1070"
+      "file": "packages/com.xiaom.fankanew.adloc-1.3.json",
+      "sha256": "35ecc3a3928f428131f9465fd3e87e7c2830b11436ac1c47bf5e051e78cf101d"
     },
     {
       "id": "com.xiaom.meitu.adloc",
       "name": "美图秀秀去广告+虚拟定位",
-      "version": "1.2",
+      "version": "1.3",
       "author": "小m",
-      "description": "美图秀秀去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
+      "description": "美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.meitu.mtxx",
-      "file": "packages/com.xiaom.meitu.adloc-1.2.json",
-      "sha256": "7cb3ebb9ba543cf7eb2a13415f6472aed00dd0221916d6ab00836e0a85ce166b"
+      "file": "packages/com.xiaom.meitu.adloc-1.3.json",
+      "sha256": "54d74be687602bb15ec9bf1d0b7453d93dc047b604a9760bbb562bb532eed380"
     },
     {
       "id": "com.xiaom.quarkdrive.adloc",
       "name": "夸克网盘去广告+虚拟定位",
-      "version": "1.2",
+      "version": "1.3",
       "author": "小m",
-      "description": "夸克网盘去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
+      "description": "夸克网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.quark.clouddrive",
-      "file": "packages/com.xiaom.quarkdrive.adloc-1.2.json",
-      "sha256": "9191b81074921a2b6eb9abeffd2c5a23853003908a3fedafb23900d20e870549"
+      "file": "packages/com.xiaom.quarkdrive.adloc-1.3.json",
+      "sha256": "0047cbde1717ac360f530e8a7eb969f5d047bc41e684617c2bf7e4f0dc8b4d22"
     }
   ]
 }
