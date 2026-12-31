@@ -5,9 +5,9 @@
   {
    "id": "com.xiaom.baidunetdisk.adloc",
    "name": "百度网盘去广告+虚拟定位",
-   "version": "1.1",
+   "version": "1.2",
    "author": "小m",
-   "description": "百度网盘去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+   "description": "百度网盘去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
    "section": "Apps",
    "app": "com.baidu.netdisk",
    "prefs": [
@@ -403,19 +403,19 @@
       "新疆·石河子市",
       "自定义（填经纬度）"
      ],
-     "default": "上海市"
+     "default": "河北·石家庄市"
     },
     {
      "key": "lat",
-     "title": "纬度（上海 31.2304）",
+     "title": "纬度（石家庄 38.05）",
      "kind": "text",
-     "default": "31.2304"
+     "default": "38.05"
     },
     {
      "key": "lng",
-     "title": "经度（上海 121.4737）",
+     "title": "经度（石家庄 114.52）",
      "kind": "text",
-     "default": "121.4737"
+     "default": "114.52"
     },
     {
      "key": "note",
@@ -428,9 +428,9 @@
   {
    "id": "com.xiaom.bluedx.adloc",
    "name": "Blued X 去广告+虚拟定位",
-   "version": "2.2",
+   "version": "2.3",
    "author": "小m",
-   "description": "Blued X 去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+   "description": "Blued X 去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
    "section": "Apps",
    "app": "com.danlan.xiaolan",
    "prefs": [
@@ -826,19 +826,19 @@
       "新疆·石河子市",
       "自定义（填经纬度）"
      ],
-     "default": "上海市"
+     "default": "河北·石家庄市"
     },
     {
      "key": "lat",
-     "title": "纬度（上海 31.2304）",
+     "title": "纬度（石家庄 38.05）",
      "kind": "text",
-     "default": "31.2304"
+     "default": "38.05"
     },
     {
      "key": "lng",
-     "title": "经度（上海 121.4737）",
+     "title": "经度（石家庄 114.52）",
      "kind": "text",
-     "default": "121.4737"
+     "default": "114.52"
     },
     {
      "key": "note",
@@ -851,9 +851,9 @@
   {
    "id": "com.xiaom.chinatelecom.adloc",
    "name": "中国电信去广告+虚拟定位",
-   "version": "1.1",
+   "version": "1.2",
    "author": "小m",
-   "description": "中国电信去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+   "description": "中国电信去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
    "section": "Apps",
    "app": "CtClient",
    "prefs": [
@@ -1249,19 +1249,19 @@
       "新疆·石河子市",
       "自定义（填经纬度）"
      ],
-     "default": "上海市"
+     "default": "河北·石家庄市"
     },
     {
      "key": "lat",
-     "title": "纬度（上海 31.2304）",
+     "title": "纬度（石家庄 38.05）",
      "kind": "text",
-     "default": "31.2304"
+     "default": "38.05"
     },
     {
      "key": "lng",
-     "title": "经度（上海 121.4737）",
+     "title": "经度（石家庄 114.52）",
      "kind": "text",
-     "default": "121.4737"
+     "default": "114.52"
     },
     {
      "key": "note",
@@ -1274,9 +1274,9 @@
   {
    "id": "com.xiaom.fanka.adloc",
    "name": "翻咔去广告+虚拟定位",
-   "version": "2.1",
+   "version": "2.2",
    "author": "小m",
-   "description": "翻咔去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+   "description": "翻咔去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
    "section": "Apps",
    "app": "com.wealoha.aloha",
    "prefs": [
@@ -1672,19 +1672,19 @@
       "新疆·石河子市",
       "自定义（填经纬度）"
      ],
-     "default": "上海市"
+     "default": "河北·石家庄市"
     },
     {
      "key": "lat",
-     "title": "纬度（上海 31.2304）",
+     "title": "纬度（石家庄 38.05）",
      "kind": "text",
-     "default": "31.2304"
+     "default": "38.05"
     },
     {
      "key": "lng",
-     "title": "经度（上海 121.4737）",
+     "title": "经度（石家庄 114.52）",
      "kind": "text",
-     "default": "121.4737"
+     "default": "114.52"
     },
     {
      "key": "note",
@@ -1697,9 +1697,9 @@
   {
    "id": "com.xiaom.fankanew.adloc",
    "name": "翻咔（新版）去广告+虚拟定位",
-   "version": "1.1",
+   "version": "1.2",
    "author": "小m",
-   "description": "翻咔（新版）去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+   "description": "翻咔（新版）去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
    "section": "Apps",
    "app": "com.jiccos.aloha",
    "prefs": [
@@ -2095,19 +2095,19 @@
       "新疆·石河子市",
       "自定义（填经纬度）"
      ],
-     "default": "上海市"
+     "default": "河北·石家庄市"
     },
     {
      "key": "lat",
-     "title": "纬度（上海 31.2304）",
+     "title": "纬度（石家庄 38.05）",
      "kind": "text",
-     "default": "31.2304"
+     "default": "38.05"
     },
     {
      "key": "lng",
-     "title": "经度（上海 121.4737）",
+     "title": "经度（石家庄 114.52）",
      "kind": "text",
-     "default": "121.4737"
+     "default": "114.52"
     },
     {
      "key": "note",
@@ -2120,9 +2120,9 @@
   {
    "id": "com.xiaom.meitu.adloc",
    "name": "美图秀秀去广告+虚拟定位",
-   "version": "1.1",
+   "version": "1.2",
    "author": "小m",
-   "description": "美图秀秀去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+   "description": "美图秀秀去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
    "section": "Apps",
    "app": "com.meitu.mtxx",
    "prefs": [
@@ -2518,19 +2518,19 @@
       "新疆·石河子市",
       "自定义（填经纬度）"
      ],
-     "default": "上海市"
+     "default": "河北·石家庄市"
     },
     {
      "key": "lat",
-     "title": "纬度（上海 31.2304）",
+     "title": "纬度（石家庄 38.05）",
      "kind": "text",
-     "default": "31.2304"
+     "default": "38.05"
     },
     {
      "key": "lng",
-     "title": "经度（上海 121.4737）",
+     "title": "经度（石家庄 114.52）",
      "kind": "text",
-     "default": "121.4737"
+     "default": "114.52"
     },
     {
      "key": "note",
@@ -2543,9 +2543,9 @@
   {
    "id": "com.xiaom.quarkdrive.adloc",
    "name": "夸克网盘去广告+虚拟定位",
-   "version": "1.1",
+   "version": "1.2",
    "author": "小m",
-   "description": "夸克网盘去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
+   "description": "夸克网盘去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认石家庄）。",
    "section": "Apps",
    "app": "com.quark.clouddrive",
    "prefs": [
@@ -2941,19 +2941,19 @@
       "新疆·石河子市",
       "自定义（填经纬度）"
      ],
-     "default": "上海市"
+     "default": "河北·石家庄市"
     },
     {
      "key": "lat",
-     "title": "纬度（上海 31.2304）",
+     "title": "纬度（石家庄 38.05）",
      "kind": "text",
-     "default": "31.2304"
+     "default": "38.05"
     },
     {
      "key": "lng",
-     "title": "经度（上海 121.4737）",
+     "title": "经度（石家庄 114.52）",
      "kind": "text",
-     "default": "121.4737"
+     "default": "114.52"
     },
     {
      "key": "note",
