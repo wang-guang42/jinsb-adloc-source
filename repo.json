@@ -1,0 +1,50 @@
+{
+ "name": "爸爸的去广告+虚拟定位源",
+ "description": "Blued X / 抖音 / 微信 / 翻咔：去广告 + 虚拟定位（经纬度在插件设置里填）",
+ "packages": [
+  {
+   "id": "com.xiaom.bluedx.adloc",
+   "name": "Blued X 去广告+虚拟定位",
+   "version": "1.0",
+   "author": "小m",
+   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）。",
+   "section": "Apps",
+   "app": "com.danlan.xiaolan",
+   "file": "packages/com.xiaom.bluedx.adloc-1.0.json",
+   "sha256": "1a321ca0b415a47f8cdf4a4df51dbc866291cfc1228edccf05198b8fc21f18f2"
+  },
+  {
+   "id": "com.xiaom.douyin.adloc",
+   "name": "抖音去广告+虚拟定位",
+   "version": "1.0",
+   "author": "小m",
+   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）。",
+   "section": "Apps",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "file": "packages/com.xiaom.douyin.adloc-1.0.json",
+   "sha256": "3b63ed27e410e41d3d3cafe5ebf0482a31e5d8a4171e95ccc34e8f7510d05d5b"
+  },
+  {
+   "id": "com.xiaom.fanka.adloc",
+   "name": "翻咔去广告+虚拟定位",
+   "version": "1.0",
+   "author": "小m",
+   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）。",
+   "section": "Apps",
+   "app": "com.wealoha.aloha",
+   "file": "packages/com.xiaom.fanka.adloc-1.0.json",
+   "sha256": "0de30c6efeb2051e520a0f1204c18a2399ef0854c977fb9999ca8742ddbd53ad"
+  },
+  {
+   "id": "com.xiaom.wechat.adloc",
+   "name": "微信去广告+虚拟定位",
+   "version": "1.0",
+   "author": "小m",
+   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/com.xiaom.wechat.adloc-1.0.json",
+   "sha256": "29daa19ee9c0a0d99307f23f1ab5c17177fba0c5bbf38145dfb2571b7046ac83"
+  }
+ ]
+}

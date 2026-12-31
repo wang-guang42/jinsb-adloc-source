@@ -1,0 +1,41 @@
+{
+ "id": "com.xiaom.douyin.adloc",
+ "name": "抖音去广告+虚拟定位",
+ "version": "1.0",
+ "author": "小m",
+ "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）。",
+ "section": "Apps",
+ "app": "com.ss.iphone.ugc.Aweme",
+ "prefs": [
+  {
+   "key": "noads",
+   "title": "去广告",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "fakeloc",
+   "title": "虚拟定位",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "lat",
+   "title": "纬度（上海 31.2304）",
+   "kind": "text",
+   "default": "31.2304"
+  },
+  {
+   "key": "lng",
+   "title": "经度（上海 121.4737）",
+   "kind": "text",
+   "default": "121.4737"
+  },
+  {
+   "key": "note",
+   "title": "改完经纬度关掉App重开再注入；定位只改App读到的坐标，不改IP",
+   "kind": "note"
+  }
+ ],
+ "script": "// 去广告 + 虚拟定位 (jinsb app tweak)\n// 去广告: 停掉常见广告SDK的加载入口(类不存在就跳过)\n// 虚拟定位: App读到的CLLocation坐标换成设置里的经纬度\n\nconst AD_LOADERS = [\n  [\"GADBannerView\", \"loadRequest:\"],\n  [\"GADInterstitialAd\", \"loadWithAdUnitID:request:completionHandler:\"],\n  [\"GADRewardedAd\", \"loadWithAdUnitID:request:completionHandler:\"],\n  [\"BUNativeExpressBannerView\", \"loadAdData\"],\n  [\"BUNativeExpressInterstitialAd\", \"loadAdData\"],\n  [\"BUSplashAdView\", \"loadAdData\"],\n  [\"CSJSplashAd\", \"loadAdData\"],\n  [\"CSJNativeExpressAdManager\", \"loadAdData\"],\n  [\"GDTSplashAd\", \"loadAdAndShowInWindow:\"],\n  [\"GDTUnifiedBannerView\", \"loadAdAndShow\"],\n  [\"GDTUnifiedInterstitialAd\", \"loadAd\"],\n  [\"KSAdSplashViewController\", \"loadAdData\"],\n  [\"MTGBannerAdView\", \"loadBannerAd\"],\n  [\"SigmobSplashAd\", \"loadSplashAd\"],\n  [\"WindSplashAd\", \"loadAdData\"],\n  [\"ABUSplashAd\", \"loadAdData\"],\n];\n\nconst switches = [];\nfor (const [name, sel] of AD_LOADERS) {\n  try {\n    if (cls(name)) switches.push(always(name, sel, 0));\n  } catch (e) { log(\"adblock skip \" + name + \": \" + e); }\n}\nlog(\"adblock loaders hooked: \" + switches.length);\n\nfunction fakeCoord() {\n  const lat = parseFloat(pref(\"lat\")), lng = parseFloat(pref(\"lng\"));\n  if (isNaN(lat) || isNaN(lng)) return null;\n  return [lat, lng];\n}\n\nhook(\"CLLocation\", \"coordinate\", (self, orig) => {\n  if (pref(\"fakeloc\")) {\n    const c = fakeCoord();\n    if (c) return c;\n  }\n  return orig();\n});\n\nfunction apply() { for (const turn of switches) turn(!!pref(\"noads\")); }\napply();\nonPrefs(apply);\nonSwitch(on => { for (const turn of switches) turn(on && !!pref(\"noads\")); });\n"
+}
