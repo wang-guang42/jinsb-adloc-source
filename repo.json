@@ -5,46 +5,46 @@
   {
    "id": "com.xiaom.bluedx.adloc",
    "name": "Blued X 去广告+虚拟定位",
-   "version": "1.8",
+   "version": "1.9",
    "author": "小m",
    "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
    "section": "Apps",
    "app": "com.danlan.xiaolan",
-   "file": "packages/com.xiaom.bluedx.adloc-1.8.json",
-   "sha256": "e3b783cf53a8ebdc6bec05c453b07bd0f99df7dfb10c83fcdf94633b7715c47d"
+   "file": "packages/com.xiaom.bluedx.adloc-1.9.json",
+   "sha256": "370448a9860be78e036853300b20aa5dd7947b98a3cd4ddeb0d03d3828972f8d"
   },
   {
    "id": "com.xiaom.douyin.adloc",
    "name": "抖音去广告+虚拟定位",
-   "version": "1.8",
+   "version": "1.9",
    "author": "小m",
    "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
    "section": "Apps",
    "app": "com.ss.iphone.ugc.Aweme",
-   "file": "packages/com.xiaom.douyin.adloc-1.8.json",
-   "sha256": "b21c1195905e77cc36aae78c82768f10c1058eaf1e485fdb0e535cc1ac4c0708"
+   "file": "packages/com.xiaom.douyin.adloc-1.9.json",
+   "sha256": "751ad7fd9a5bd00d7ea0c0a70eafed1e860e8abe54112927eab5172b6ccfed0f"
   },
   {
    "id": "com.xiaom.fanka.adloc",
    "name": "翻咔去广告+虚拟定位",
-   "version": "1.8",
+   "version": "1.9",
    "author": "小m",
    "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
    "section": "Apps",
    "app": "com.wealoha.aloha",
-   "file": "packages/com.xiaom.fanka.adloc-1.8.json",
-   "sha256": "69372954f8749030aee19f88ad8290ffeb4bccbb6449c7c67c79c5ffa55092a1"
+   "file": "packages/com.xiaom.fanka.adloc-1.9.json",
+   "sha256": "2955857ba40395ad5944e74c3b7159dc4151055d76895974a42df0feb959847e"
   },
   {
    "id": "com.xiaom.wechat.adloc",
    "name": "微信去广告+虚拟定位",
-   "version": "1.8",
+   "version": "1.9",
    "author": "小m",
    "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/com.xiaom.wechat.adloc-1.8.json",
-   "sha256": "1cd31f391b5b2d02c7a3ea363c30c7fbda9312865fe772575a5401ae209d04b4"
+   "file": "packages/com.xiaom.wechat.adloc-1.9.json",
+   "sha256": "2b25e0a016f038d52fbb92f075167e9554ed5e416424533acf118e9e2fa9c289"
   }
  ]
 }
