@@ -1,0 +1,70 @@
+{
+ "id": "com.xiaom.wechat.adloc",
+ "name": "微信去广告+虚拟定位",
+ "version": "1.2",
+ "author": "小m",
+ "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
+ "section": "Apps",
+ "app": "com.tencent.xin",
+ "prefs": [
+  {
+   "key": "noads",
+   "title": "去广告",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "fakeloc",
+   "title": "虚拟定位",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "antiscreen",
+   "title": "屏蔽截录屏检测",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "city",
+   "title": "虚拟定位城市",
+   "kind": "choice",
+   "options": [
+    "上海",
+    "北京",
+    "广州",
+    "深圳",
+    "成都",
+    "杭州",
+    "武汉",
+    "西安",
+    "南京",
+    "重庆",
+    "天津",
+    "长沙",
+    "郑州",
+    "石家庄",
+    "自定义（填经纬度）"
+   ],
+   "default": "上海"
+  },
+  {
+   "key": "lat",
+   "title": "纬度（上海 31.2304）",
+   "kind": "text",
+   "default": "31.2304"
+  },
+  {
+   "key": "lng",
+   "title": "经度（上海 121.4737）",
+   "kind": "text",
+   "default": "121.4737"
+  },
+  {
+   "key": "note",
+   "title": "改完经纬度关掉App重开再注入；定位只改App读到的坐标，不改IP",
+   "kind": "note"
+  }
+ ],
+ "script": "// 去广告 + 虚拟定位 (jinsb app tweak)\n// 去广告: 停掉常见广告SDK的加载入口(类不存在就跳过)\n// 虚拟定位: App读到的CLLocation坐标换成设置里的经纬度\n\nconst AD_LOADERS = [\n  [\"GADBannerView\", \"loadRequest:\"],\n  [\"GADInterstitialAd\", \"loadWithAdUnitID:request:completionHandler:\"],\n  [\"GADRewardedAd\", \"loadWithAdUnitID:request:completionHandler:\"],\n  [\"BUNativeExpressBannerView\", \"loadAdData\"],\n  [\"BUNativeExpressInterstitialAd\", \"loadAdData\"],\n  [\"BUSplashAdView\", \"loadAdData\"],\n  [\"CSJSplashAd\", \"loadAdData\"],\n  [\"CSJNativeExpressAdManager\", \"loadAdData\"],\n  [\"GDTSplashAd\", \"loadAdAndShowInWindow:\"],\n  [\"GDTUnifiedBannerView\", \"loadAdAndShow\"],\n  [\"GDTUnifiedInterstitialAd\", \"loadAd\"],\n  [\"KSAdSplashViewController\", \"loadAdData\"],\n  [\"MTGBannerAdView\", \"loadBannerAd\"],\n  [\"SigmobSplashAd\", \"loadSplashAd\"],\n  [\"WindSplashAd\", \"loadAdData\"],\n  [\"ABUSplashAd\", \"loadAdData\"],\n];\n\nconst switches = [];\nfor (const [name, sel] of AD_LOADERS) {\n  try {\n    if (cls(name)) switches.push(always(name, sel, 0));\n  } catch (e) { log(\"adblock skip \" + name + \": \" + e); }\n}\nlog(\"adblock loaders hooked: \" + switches.length);\n\nfunction fakeCoord() {\n  const lat = parseFloat(pref(\"lat\")), lng = parseFloat(pref(\"lng\"));\n  if (isNaN(lat) || isNaN(lng)) return null;\n  return [lat, lng];\n}\n\nhook(\"CLLocation\", \"coordinate\", (self, orig) => {\n  if (pref(\"fakeloc\")) {\n    const c = fakeCoord();\n    if (c) return c;\n  }\n  return orig();\n});\n\nfunction apply() { for (const turn of switches) turn(!!pref(\"noads\")); }\napply();\nonPrefs(apply);\nonSwitch(on => { for (const turn of switches) turn(on && !!pref(\"noads\")); for (const turn of screenSwitches) turn(on && !!pref(\"antiscreen\")); });\n\n// 屏蔽截录屏检测: isCaptured永远报没在录屏; 截屏/录屏状态变化通知不让App订阅到\nconst screenSwitches = [];\ntry { if (cls(\"UIScreen\")) screenSwitches.push(always(\"UIScreen\", \"isCaptured\", 0)); } catch (e) { log(\"antiscreen skip UIScreen: \" + e); }\n\nhook(\"NSNotificationCenter\", \"addObserver:selector:name:object:\", (self, orig, observer, sel, name, obj) => {\n  if (pref(\"antiscreen\") && name) {\n    const n = String(name);\n    if (n.includes(\"UserDidTakeScreenshot\") || n.includes(\"CapturedDidChange\")) {\n      log(\"antiscreen blocked observer for \" + n);\n      return;\n    }\n  }\n  orig(observer, sel, name, obj);\n});\n\nfunction applyScreen() { for (const turn of screenSwitches) turn(!!pref(\"antiscreen\")); }\napplyScreen();\nonPrefs(applyScreen);\n\n// v1.2: 城市选择定位 + 拦广告请求 + 隐藏开屏广告视图\nconst CITY_COORDS = {\n  \"上海\": [31.2304, 121.4737], \"北京\": [39.9042, 116.4074], \"广州\": [23.1291, 113.2644],\n  \"深圳\": [22.5431, 114.0579], \"成都\": [30.5728, 104.0668], \"杭州\": [30.2741, 120.1551],\n  \"武汉\": [30.5928, 114.3055], \"西安\": [34.3416, 108.9398], \"南京\": [32.0603, 118.7969],\n  \"重庆\": [29.5630, 106.5516], \"天津\": [39.3434, 117.3616], \"长沙\": [28.2282, 112.9388],\n  \"郑州\": [34.7466, 113.6254], \"石家庄\": [38.0428, 114.5149]\n};\nconst _origFakeCoord = fakeCoord;\nfakeCoord = function() {\n  const city = pref(\"city\");\n  if (city && CITY_COORDS[city]) return CITY_COORDS[city];\n  return _origFakeCoord();\n};\n\nconst AD_HOSTS = [\"pangolin-sdk-toutiao\", \"byteoversea\", \"zijieapi\", \"admaster\", \"miaozhen\",\n  \"gdt.qq.com\", \"e.qq.com\", \"adsmind\", \"doubleclick\", \"googlesyndication\", \"googleadservices\",\n  \"ksad\", \"kuaishou\", \"sigmob\", \"mintegral\", \"applovin\", \"unityads\", \"vungle\", \"chartboost\",\n  \"adcolony\", \"inmobi\", \"mopub\", \"facebook.com/ads\", \"ads.\", \"adserver\", \"adservice\"];\nhook(\"NSURLSessionTask\", \"resume\", (self, orig) => {\n  if (pref(\"noads\")) {\n    try {\n      const req = self.currentRequest();\n      const url = req && req.URL() ? String(req.URL().absoluteString()) : \"\";\n      if (url && AD_HOSTS.some(h => url.includes(h))) { log(\"adblock blocked \" + url.slice(0, 80)); return; }\n    } catch (e) {}\n  }\n  orig();\n});\n\nfunction hideSplashViews(view, depth) {\n  if (!view || depth > 6) return;\n  try {\n    const name = String(view.className ? view.className() : view);\n    if (/splash|advert|adview|adbanner|launchad/i.test(name) && !/noad/i.test(name)) {\n      view.setHidden_(1); log(\"adblock hid \" + name);\n    }\n    const subs = view.subviews();\n    if (subs) for (const s of subs) hideSplashViews(s, depth + 1);\n  } catch (e) {}\n}\nevery(0.5, () => {\n  if (!pref(\"noads\")) return;\n  try { for (const w of views(\"UIWindow\")) hideSplashViews(w, 0); } catch (e) {}\n});\n"
+}
