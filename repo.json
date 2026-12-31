@@ -5,79 +5,79 @@
     {
       "id": "com.xiaom.baidunetdisk.adloc",
       "name": "百度网盘去广告+虚拟定位",
-      "version": "1.6",
+      "version": "1.7",
       "author": "小m",
       "description": "百度网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.baidu.netdisk",
-      "file": "packages/com.xiaom.baidunetdisk.adloc-1.6.json",
-      "sha256": "508df2bdffe698a8efba9fa405ac30eb92046e1b0fa8dcf7b4aaa1dab21ff38a"
+      "file": "packages/com.xiaom.baidunetdisk.adloc-1.7.json",
+      "sha256": "cf9f426fa1b36999b2aa955ae469c6a3f9d347cceecb10d12615cc6c193b2bbe"
     },
     {
       "id": "com.xiaom.bluedx.adloc",
       "name": "Blued X 去广告+虚拟定位",
-      "version": "3.3",
+      "version": "3.4",
       "author": "小m",
       "description": "Blued X 去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.danlan.xiaolan",
-      "file": "packages/com.xiaom.bluedx.adloc-3.3.json",
-      "sha256": "21a8d59b096ed3df53bb64522c4a34b4ca57b3184255cc149c8202828a57eb5c"
+      "file": "packages/com.xiaom.bluedx.adloc-3.4.json",
+      "sha256": "bf3e0e5fc942f9ffa182369fa4d5643faadc14b224b3fb4928526581f56199ec"
     },
     {
       "id": "com.xiaom.chinatelecom.adloc",
       "name": "中国电信去广告+虚拟定位",
-      "version": "1.6",
+      "version": "1.7",
       "author": "小m",
       "description": "中国电信去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "CtClient",
-      "file": "packages/com.xiaom.chinatelecom.adloc-1.6.json",
-      "sha256": "7b463eb576d55e372a3c7f52590efe904dd3946e93917f230c0928716db273ef"
+      "file": "packages/com.xiaom.chinatelecom.adloc-1.7.json",
+      "sha256": "9451a1ae3447bf8c1fbd38835bf061606b036a1fde8299fdcc5b9ff51922d6be"
     },
     {
       "id": "com.xiaom.fanka.adloc",
       "name": "翻咔去广告+虚拟定位",
-      "version": "2.6",
+      "version": "2.7",
       "author": "小m",
       "description": "翻咔去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.wealoha.aloha",
-      "file": "packages/com.xiaom.fanka.adloc-2.6.json",
-      "sha256": "f40dfefede047ee49d2b26d6c9e8fc9eef028a29c1464cfe75f8c78a44c85cea"
+      "file": "packages/com.xiaom.fanka.adloc-2.7.json",
+      "sha256": "49f4285c55e8fc5cff57ca716c05cbf5747b655076928ec67aed36c368447de2"
     },
     {
       "id": "com.xiaom.fankanew.adloc",
       "name": "翻咔（新版）去广告+虚拟定位",
-      "version": "1.6",
+      "version": "1.7",
       "author": "小m",
       "description": "翻咔（新版）去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.jiccos.aloha",
-      "file": "packages/com.xiaom.fankanew.adloc-1.6.json",
-      "sha256": "2c68780f31b7ce75c00e83bb79e665aea18742469eaa4a3aab48e46bda6cf21b"
+      "file": "packages/com.xiaom.fankanew.adloc-1.7.json",
+      "sha256": "c981558608ccfb456e2e92c4be1d64b073c9c8908ab10b33c9de01516d5855bd"
     },
     {
       "id": "com.xiaom.meitu.adloc",
       "name": "美图秀秀去广告+虚拟定位",
-      "version": "1.6",
+      "version": "1.7",
       "author": "小m",
       "description": "美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.meitu.mtxx",
-      "file": "packages/com.xiaom.meitu.adloc-1.6.json",
-      "sha256": "bb34a12bdac60d927c6b238553b27ee3f4a1dd645c828e4ed483bdd74184bff3"
+      "file": "packages/com.xiaom.meitu.adloc-1.7.json",
+      "sha256": "7e6fb92ce0d5e42e4fec57289b0808cc3ffc02240e6a4c34d1f5939e0381a356"
     },
     {
       "id": "com.xiaom.quarkdrive.adloc",
       "name": "夸克网盘去广告+虚拟定位",
-      "version": "1.6",
+      "version": "1.7",
       "author": "小m",
       "description": "夸克网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.quark.clouddrive",
-      "file": "packages/com.xiaom.quarkdrive.adloc-1.6.json",
-      "sha256": "83f94581ccfc25567c50b696b7cc4b764c2994631254b69fe055a92cd0e9b369"
+      "file": "packages/com.xiaom.quarkdrive.adloc-1.7.json",
+      "sha256": "933d7653195f4dff8de064110807972add047589c8e4f1ee17036f4417a76178"
     }
   ]
 }
