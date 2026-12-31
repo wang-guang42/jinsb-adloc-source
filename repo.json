@@ -36,17 +36,6 @@
       "sha256": "10b82df7f49472afd8efe8c29ac305e4e551eab775d02a2e5e4c6890e38ac00b"
     },
     {
-      "id": "com.xiaom.douyin.adloc",
-      "name": "抖音去广告+虚拟定位",
-      "version": "2.1",
-      "author": "小m",
-      "description": "抖音去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
-      "section": "Apps",
-      "app": "com.ss.iphone.ugc.Aweme",
-      "file": "packages/com.xiaom.douyin.adloc-2.1.json",
-      "sha256": "625caecbe16d2b7917636890cee22a6edfd081ea6d9cab47e0f63119a145ee57"
-    },
-    {
       "id": "com.xiaom.fanka.adloc",
       "name": "翻咔去广告+虚拟定位",
       "version": "2.1",
@@ -89,17 +78,6 @@
       "app": "com.quark.clouddrive",
       "file": "packages/com.xiaom.quarkdrive.adloc-1.1.json",
       "sha256": "7bd9b0baf1992e638d8be65be6f884fd8c347c2dddc955a1d639c78a5cfe8bc6"
-    },
-    {
-      "id": "com.xiaom.wechat.adloc",
-      "name": "微信去广告+虚拟定位",
-      "version": "2.1",
-      "author": "小m",
-      "description": "微信去广告+虚拟定位：只留去广告（开屏/信息流/插屏分开开关）和虚拟定位（全国城市，默认上海）。",
-      "section": "Apps",
-      "app": "com.tencent.xin",
-      "file": "packages/com.xiaom.wechat.adloc-2.1.json",
-      "sha256": "a9c05e76d09d4fe842dd2b3567f630fbf4d43b8b3f24fac362af33bf9af9df61"
     }
   ]
 }
