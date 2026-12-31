@@ -5,79 +5,79 @@
     {
       "id": "com.xiaom.baidunetdisk.adloc",
       "name": "百度网盘去广告+虚拟定位",
-      "version": "1.12",
+      "version": "1.13",
       "author": "小m",
       "description": "百度网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.baidu.netdisk",
-      "file": "packages/com.xiaom.baidunetdisk.adloc-1.12.json",
-      "sha256": "fad16c4266ef9e2d9a8badabe04da966df2a5246c388cb3d4c8ead5e506b7aeb"
+      "file": "packages/com.xiaom.baidunetdisk.adloc-1.13.json",
+      "sha256": "1eaa0b4242d73d15f53519a36022afbfc90d0883bc2001146bc9d951fec81405"
     },
     {
       "id": "com.xiaom.bluedx.adloc",
       "name": "Blued X 去广告+虚拟定位",
-      "version": "3.9",
+      "version": "3.10",
       "author": "小m",
       "description": "Blued X 去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.danlan.xiaolan",
-      "file": "packages/com.xiaom.bluedx.adloc-3.9.json",
-      "sha256": "99f2d30662db5622a16858de0142dbe4579d5a566b16cbf0af60fa3e4685e731"
+      "file": "packages/com.xiaom.bluedx.adloc-3.10.json",
+      "sha256": "1e3236ad08d30595895a796ca4c4a7701fb0f9c1db4805934e6be782ab4359ea"
     },
     {
       "id": "com.xiaom.chinatelecom.adloc",
       "name": "中国电信去广告+虚拟定位",
-      "version": "1.12",
+      "version": "1.13",
       "author": "小m",
       "description": "中国电信去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "CtClient",
-      "file": "packages/com.xiaom.chinatelecom.adloc-1.12.json",
-      "sha256": "4f89e43f30424553c98b318de2c8cec1fd5f2eed2aae0910df915ac91e90aaca"
+      "file": "packages/com.xiaom.chinatelecom.adloc-1.13.json",
+      "sha256": "77957f6518522b83f3612df239c4c918c03bfdd247e3439802213bd6522c60e4"
     },
     {
       "id": "com.xiaom.fanka.adloc",
       "name": "翻咔去广告+虚拟定位",
-      "version": "2.12",
+      "version": "2.13",
       "author": "小m",
       "description": "翻咔去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.wealoha.aloha",
-      "file": "packages/com.xiaom.fanka.adloc-2.12.json",
-      "sha256": "22facdc9d2fcef65a6bb468d4566692de66b0096154bf220b01bc71d7ec744d3"
+      "file": "packages/com.xiaom.fanka.adloc-2.13.json",
+      "sha256": "5f6ba599d70efd3f01730fc986afd44e1e868202e10803bdf6ad9193575da375"
     },
     {
       "id": "com.xiaom.fankanew.adloc",
       "name": "翻咔（新版）去广告+虚拟定位",
-      "version": "1.12",
+      "version": "1.13",
       "author": "小m",
       "description": "翻咔（新版）去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.jiccos.aloha",
-      "file": "packages/com.xiaom.fankanew.adloc-1.12.json",
-      "sha256": "ef5540569c32cbf07c8854e60f1881ae7422319308642cbfb5cad9f129480aee"
+      "file": "packages/com.xiaom.fankanew.adloc-1.13.json",
+      "sha256": "89ae059436a88ba5159712b316e1450494db64f639e4675c4cf6aad6ee067914"
     },
     {
       "id": "com.xiaom.meitu.adloc",
       "name": "美图秀秀去广告+虚拟定位",
-      "version": "1.12",
+      "version": "1.13",
       "author": "小m",
       "description": "美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.meitu.mtxx",
-      "file": "packages/com.xiaom.meitu.adloc-1.12.json",
-      "sha256": "fd7de6c0659ac75e4355dd5999e5cae456c96a6e85b4ac3e6d6c447e709cacf5"
+      "file": "packages/com.xiaom.meitu.adloc-1.13.json",
+      "sha256": "0b9d19903866c801ce4a4fd91c56a4480708c1c74b7744e00b7f0a0da80f54bd"
     },
     {
       "id": "com.xiaom.quarkdrive.adloc",
       "name": "夸克网盘去广告+虚拟定位",
-      "version": "1.12",
+      "version": "1.13",
       "author": "小m",
       "description": "夸克网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
       "section": "Apps",
       "app": "com.quark.clouddrive",
-      "file": "packages/com.xiaom.quarkdrive.adloc-1.12.json",
-      "sha256": "034112b98fa0a08d49b960e6eba68a605eb27a1369bd36e0e094633c85fbd76c"
+      "file": "packages/com.xiaom.quarkdrive.adloc-1.13.json",
+      "sha256": "71960686d74f7af0f0f4fb8627d5be3e483c597fe78a4a1eae7ffb0ae9011824"
     }
   ]
 }
