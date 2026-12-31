@@ -5,46 +5,46 @@
   {
    "id": "com.xiaom.bluedx.adloc",
    "name": "Blued X 去广告+虚拟定位",
-   "version": "1.0",
+   "version": "1.1",
    "author": "小m",
-   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）。",
+   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
    "section": "Apps",
    "app": "com.danlan.xiaolan",
-   "file": "packages/com.xiaom.bluedx.adloc-1.0.json",
-   "sha256": "1a321ca0b415a47f8cdf4a4df51dbc866291cfc1228edccf05198b8fc21f18f2"
+   "file": "packages/com.xiaom.bluedx.adloc-1.1.json",
+   "sha256": "ce3a8537c606f97f86dc7b6ad88bd6bfe212209be81655cd317ac9187f6f4979"
   },
   {
    "id": "com.xiaom.douyin.adloc",
    "name": "抖音去广告+虚拟定位",
-   "version": "1.0",
+   "version": "1.1",
    "author": "小m",
-   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）。",
+   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
    "section": "Apps",
    "app": "com.ss.iphone.ugc.Aweme",
-   "file": "packages/com.xiaom.douyin.adloc-1.0.json",
-   "sha256": "3b63ed27e410e41d3d3cafe5ebf0482a31e5d8a4171e95ccc34e8f7510d05d5b"
+   "file": "packages/com.xiaom.douyin.adloc-1.1.json",
+   "sha256": "99b7e19111fdb70d7a28449b0c1e51f240cbb7e33fc9c6027b922e3b84037faf"
   },
   {
    "id": "com.xiaom.fanka.adloc",
    "name": "翻咔去广告+虚拟定位",
-   "version": "1.0",
+   "version": "1.1",
    "author": "小m",
-   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）。",
+   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
    "section": "Apps",
    "app": "com.wealoha.aloha",
-   "file": "packages/com.xiaom.fanka.adloc-1.0.json",
-   "sha256": "0de30c6efeb2051e520a0f1204c18a2399ef0854c977fb9999ca8742ddbd53ad"
+   "file": "packages/com.xiaom.fanka.adloc-1.1.json",
+   "sha256": "ef4e11f7eddfc49c39341c5d6e4b5c34edce48bc038bf4bd77340e2b517b48ff"
   },
   {
    "id": "com.xiaom.wechat.adloc",
    "name": "微信去广告+虚拟定位",
-   "version": "1.0",
+   "version": "1.1",
    "author": "小m",
-   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）。",
+   "description": "停掉常见广告SDK加载入口去广告；虚拟定位把App读到的坐标换成设置里的经纬度（默认上海）；屏蔽截屏/录屏检测（isCaptured报假、截屏通知不送达）。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/com.xiaom.wechat.adloc-1.0.json",
-   "sha256": "29daa19ee9c0a0d99307f23f1ab5c17177fba0c5bbf38145dfb2571b7046ac83"
+   "file": "packages/com.xiaom.wechat.adloc-1.1.json",
+   "sha256": "beec09317dc46b01f777993ff02b56bab20ef5b4eac64fe83f528581153ac6ff"
   }
  ]
 }
