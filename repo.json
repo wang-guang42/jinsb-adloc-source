@@ -5,13 +5,13 @@
   {
    "id": "com.xiaom.baidunetdisk.adloc",
    "name": "百度网盘去广告+虚拟定位",
-   "version": "1.13",
+   "version": "1.14",
    "author": "小m",
    "description": "百度网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
    "section": "Apps",
    "app": "com.baidu.netdisk",
-   "file": "packages/com.xiaom.baidunetdisk.adloc-1.13.json",
-   "sha256": "1eaa0b4242d73d15f53519a36022afbfc90d0883bc2001146bc9d951fec81405"
+   "file": "packages/com.xiaom.baidunetdisk.adloc-1.14.json",
+   "sha256": "700b3d371ecbb9a09328ab0e3081aa20f79e907424313a3bf332883cb24cbe47"
   },
   {
    "id": "com.xiaom.bluedx.adloc",
@@ -27,57 +27,57 @@
   {
    "id": "com.xiaom.chinatelecom.adloc",
    "name": "中国电信去广告+虚拟定位",
-   "version": "1.13",
+   "version": "1.14",
    "author": "小m",
    "description": "中国电信去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
    "section": "Apps",
    "app": "CtClient",
-   "file": "packages/com.xiaom.chinatelecom.adloc-1.13.json",
-   "sha256": "77957f6518522b83f3612df239c4c918c03bfdd247e3439802213bd6522c60e4"
+   "file": "packages/com.xiaom.chinatelecom.adloc-1.14.json",
+   "sha256": "179a03e5ebd422f9231f857e3807d6a92fce74e25e6978b48b32c318200e6215"
   },
   {
    "id": "com.xiaom.fanka.adloc",
    "name": "翻咔去广告+虚拟定位",
-   "version": "2.13",
+   "version": "2.14",
    "author": "小m",
    "description": "翻咔去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
    "section": "Apps",
    "app": "com.wealoha.aloha",
-   "file": "packages/com.xiaom.fanka.adloc-2.13.json",
-   "sha256": "5f6ba599d70efd3f01730fc986afd44e1e868202e10803bdf6ad9193575da375"
+   "file": "packages/com.xiaom.fanka.adloc-2.14.json",
+   "sha256": "09fa053c6e5fddf942e391140fddc29622c583cd648e6399dd9375c1d93e9378"
   },
   {
    "id": "com.xiaom.fankanew.adloc",
    "name": "翻咔（新版）去广告+虚拟定位",
-   "version": "1.13",
+   "version": "1.14",
    "author": "小m",
    "description": "翻咔（新版）去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
    "section": "Apps",
    "app": "com.jiccos.aloha",
-   "file": "packages/com.xiaom.fankanew.adloc-1.13.json",
-   "sha256": "89ae059436a88ba5159712b316e1450494db64f639e4675c4cf6aad6ee067914"
+   "file": "packages/com.xiaom.fankanew.adloc-1.14.json",
+   "sha256": "539fce755b0dd83a2dd4c8edbb36659af8a264201c5874cd22c935064905c58c"
   },
   {
    "id": "com.xiaom.meitu.adloc",
    "name": "美图秀秀去广告+虚拟定位",
-   "version": "1.13",
+   "version": "1.14",
    "author": "小m",
    "description": "美图秀秀去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
    "section": "Apps",
    "app": "com.meitu.mtxx",
-   "file": "packages/com.xiaom.meitu.adloc-1.13.json",
-   "sha256": "0b9d19903866c801ce4a4fd91c56a4480708c1c74b7744e00b7f0a0da80f54bd"
+   "file": "packages/com.xiaom.meitu.adloc-1.14.json",
+   "sha256": "7b9fb0ad4ec462a299df6cfd0d3d071e50d73261c3ab4b908838d7113910e90c"
   },
   {
    "id": "com.xiaom.quarkdrive.adloc",
    "name": "夸克网盘去广告+虚拟定位",
-   "version": "1.13",
+   "version": "1.14",
    "author": "小m",
    "description": "夸克网盘去广告+虚拟定位最终版：开屏/信息流/插屏分开开关，停广告SDK并按类名隐藏自家广告，定位默认石家庄。",
    "section": "Apps",
    "app": "com.quark.clouddrive",
-   "file": "packages/com.xiaom.quarkdrive.adloc-1.13.json",
-   "sha256": "71960686d74f7af0f0f4fb8627d5be3e483c597fe78a4a1eae7ffb0ae9011824"
+   "file": "packages/com.xiaom.quarkdrive.adloc-1.14.json",
+   "sha256": "d5f3c99e3ebcc797739e2c5ca2b2f45fbeaa658d01232c9431d6076895e6f2a6"
   }
  ]
 }
